@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\bin\Debug\tg-pratica1.exe.config
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\bin\Debug\tg-pratica1.exe
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\bin\Debug\tg-pratica1.pdb
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\obj\Debug\tg-pratica1.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\obj\Debug\tg-pratica1.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\obj\Debug\tg-pratica1.exe
+C:\Users\User\source\repos\tg-pratica1\tg-pratica1\obj\Debug\tg-pratica1.pdb
